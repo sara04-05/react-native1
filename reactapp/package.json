@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "main": "expo-router/entry",
   "dependencies": {
-    "@expo/ui": "~58.1.0",
     "@expo/vector-icons": "~14.0.4",
     "@react-navigation/bottom-tabs": "^7.22.1",
     "@react-navigation/stack": "^7.12.2",
@@ -27,8 +26,7 @@
     "react-native-reanimated": "~3.16.1",
     "react-native-safe-area-context": "4.12.0",
     "react-native-screens": "~4.4.0",
-    "react-native-web": "~0.19.13",
-    "react-native-worklets": "0.13.0"
+    "react-native-web": "~0.19.13"
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
