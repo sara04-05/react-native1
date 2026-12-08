@@ -1,13 +1,13 @@
-import {StatusBar} from "expo-status-bar";
-import { StyleSheet, Text, View } from "react-native";
-import {NavigationContainer} from "@react-navigation/stack";
-import Home from "./src/screens/Home";
-import StackNavigator from "./src/navigation/StackNavigator"
+import React from "react";
+import {NavigationContainer} from "@react-navigation/native"
+import BottomTabNavigator from "./src/navigation/TabNavigator";
+// import StackNavigator from "./src/navigation/StackNavigator"
 
-export default function App(){
+const App =() =>{
     return(
         <NavigationContainer>
-            <StackNavigator/>
+            <BottomTabNavigator/>
         </NavigationContainer>
     );
 }
+export default App;

@@ -16,9 +16,17 @@ const MainStackNavigator = ({navigation}) => {
     return(
         <Stack.Navigator screenOptions = {screenOptionStyle}>
             <Stack.Screen name = "Home" component = {Home}/>
-            <Stack.Screen name = "About" component = {About}/>
+            {/* <Stack.Screen name = "About" component = {About}/> */}
         </Stack.Navigator>
     )
 }
 
-export default MainStackNavigator;
+const AboutStackNavigator = ({navigator}) => {
+    return(
+        <Stack.Navigator screenOptions={screenOptionStyle}>
+            <Stack.Screen name="About" component={About}/>
+        </Stack.Navigator>
+
+    );
+}
+export default {MainStackNavigator, AboutStackNavigator};
